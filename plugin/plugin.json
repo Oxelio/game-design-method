@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "game-design-method",
+  "version": "0.1.0",
+  "description": "Experimental game design workflow for discovery, direction, systems, playtesting and functional handoff.",
+  "author": {
+    "name": "Oxelio"
+  },
+  "repository": "https://github.com/Oxelio/game-design-method",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Game Design Method",
+        "shortDescription": "Design, test and refine games",
+        "longDescription": "A private experimental assistant for game direction, design discovery, systems design, playtesting and functional handoffs. Uses versioned method guidance; does not establish project canon or guarantee game quality.",
+        "developerName": "Oxelio",
+        "category": "Creativity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Explore a game mechanic and plan a minimal playtest.",
+          "Review these rules for systemic interactions and risks.",
+          "Prepare a functional handoff without inventing requirements."
+        ]
+      }
+    }
+  }
+}
