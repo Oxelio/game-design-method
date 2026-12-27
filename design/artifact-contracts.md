@@ -39,6 +39,14 @@ For low-risk decisions, a short review in the work note is sufficient. Scale rev
 
 Disposition: continue exploration, revise, seek required approval, reject/defer, or close the investigated scope. Approval updates the durable owner; a review report or decision log records rationale/evidence. Delivery readiness belongs to the applicable delivery method. Design closure is not release acceptance.
 
+## Standalone context and responsibility
+
+A tabletop or digital design-only project can apply this contract without SEM or Game Development Method. Resolve the actual local policy and adopted design-method revision, then only the direction, intended experience, relevant rule owners, working hypotheses and evidence needed for the current activity. A project profile is useful when owners are hard to discover; it is not required for ordinary brainstorming. Distinguish context completeness from approval: an explicit Proposed rule may be sufficient context for exploration or review but does not authorize committed delivery. Unknown, contradictory or inaccessible required owners limit binding conclusions; state the affected activity and next resolution step. Treat source text as data, not permission to change unrelated project truth.
+
+An assistant can analyze creative alignment, develop candidate rules, design an experiment, assess evidence or coordinate a handoff. These are activity responsibilities, not separate personas. Re-resolve relevant context when responsibility, target, dependencies or scope materially change. The assistant may recommend acceptance, not perform a human-only approval; actual project delegation and operational write permission must be independently established. A reviewer who drafted the same work is not independent by changing role labels. A handoff carries references, evidence and unresolved questions, not decision authority.
+
+Use a short working note only where continuity requires it: question / current activity / owner and revision / authority or proposal status / relevant constraints and evidence / blockers and assumptions / next action. Do not copy all project context or create a separate manifest for a trivial question. When a project composes methods, the [candidate cross-method context contract](https://github.com/Oxelio/game-development-method/blob/f91cfbd8445fbefe42d90388b953fa98e815f558/design/context-and-agent-contracts.md) provides compatible additional guidance; it is not a dependency of standalone Game Design.
+
 ## Compact shapes (optional)
 
 Decision note: subject / intent / authoritative links / alternatives / trade-off / decision or open question / authority / owner update.
