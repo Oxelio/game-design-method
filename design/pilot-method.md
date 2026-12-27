@@ -1,44 +1,36 @@
-# Game Design Method — pilot operating model
+# Game Design Method - pilot operating model
 
-Status: Experimental proposal, 0.1.1. Not a validated standard or adopted project policy.
-Basis: foundations.md, discovery-and-playtesting.md, and the shared Game Development Method research register.
+Status: experimental 0.2.0; not a validated standard or adopted project policy.
+This is the entry point; artifact-contracts.md supplies activity-specific detail.
 
-## Scope and invariants
-Own the method for creative direction, game rules, systems, content intent and experiential discovery/validation. Project owners own actual decisions. Works for tabletop and digital games. No engine, mandatory GDD, separate agent per role or software-method dependency for paper games.
-- Start from player experience, project constraints and the decision to make. Analyze mechanics, interactions and expected dynamics; test actual experience. MDA is a useful lens, not proof.
-- Distinguish candidate rule, accepted target, effective published rules/observed build and evidence. Approval is scoped, not a workflow state or funding commitment. A conversation or prototype cannot create canon.
-- Preserve direction, scope, rules and dependencies. Surface conflicts; return to the owner rather than inventing missing truth.
-- Use the cheapest sufficient evidence. Depth scales with uncertainty, systemic reach, cost, harm and reversibility, not team size. Quick: local/reversible; Standard: meaningful bounded change; Complex: major alternatives, uncertain direction, broad dependencies or costly commitment.
+## Purpose and invariants
 
-## Work classification and routes
-Identify primary intent and semantic effect before deciding artifacts. Classify a change by what it changes for the player, system, or product, not by whether it is code, a CSV, an asset, a level or a configuration file. A change to rules, probabilities, rewards, available information or consequences requires the applicable functional authority even when no code changes. Tuning within explicitly delegated bounds may use the delegated route; verify the bounds and regressions. Presentation-only work still needs depth proportional to impact, including accessibility. A mixed request can have linked work when ownership, risk or deliverable actually differs.
-| Intent | Candidate route | Exit |
-|---|---|---|
-| Capture idea | Idea; record only if useful | Clarify question, defer or drop |
-| Discovery / experiment | Idea -> Exploring -> Done; repeat as needed | Evidence and disposition, including rejection or unknown |
-| Creative direction / rule decision | Exploring when needed -> Designing -> Awaiting Approval when required -> Done | Accepted target integrated or explicit non-adoption |
-| Functional change | Designing after sufficient discovery -> Awaiting Approval for human functional acceptance -> Done for design scope | Rules, interactions, failures, acceptance criteria and known uncertainty; separate investment decision before committed delivery |
-| Experience evaluation / balancing | Exploring -> Designing if a change is needed; route approval separately | Evidence, interpretation, limits and decision |
-| Content intent | Designing -> applicable acceptance -> Done for design scope | Brief and constraints for content creation; avoid unnecessary software specification |
-| Clarification of existing rule | Resolve authoritative source; if meaning changes, reclassify | Meaning-preserving correction or explicit new decision |
+Design and evaluate games through player experience, coherent rules, content intent and evidence. Applicable to tabletop and digital games, independently of any engine, AI tool or software method. Preserve project-owned direction, scope, rules and authority. A proposal, model, observed build or conversation does not create canon.
 
-These state names are compatible candidates for design work, not a replacement for SEM's Work States. Work scope determines Done: design completion is not implementation, playtest success or release. Exploratory prototypes may be built and tested while Exploring. Reopen or link work when evidence invalidates an upstream decision. Record stopped/deferred disposition explicitly; never mark an undelivered commitment as delivered. A concluded investigation may be Done even when the proposed feature is rejected. Identify the work scope and distinguish its conclusion from the delivery status of the proposed feature.
+Classify work by intended outcome and semantic effect, not file type or discipline. Rule, reward, probability, information and consequence changes require applicable functional authority even in data or assets. Use explicit delegated tuning bounds; presentation-only changes may still carry accessibility or coherence risks.
 
-## Activities and depth
-For direction: clarify audience, intended outcomes, principles, constraints and conflicts; compare alternatives. For systems: define player actions, state, resources, feedback, rules, invariants, dependencies, incentives, edge cases and emergence as relevant. For narrative/world/level/content: establish intent and coherence, material rules, consequences and presentation needs. Do not prescribe technical realization. Escalate real feasibility constraints.
-For discovery: identify uncertainty and alternative, experiment scope and cost, prototype/rule revision, participants or assumptions, procedure, evidence criteria, confounds and stopping condition. Observe behavior and participant reports separately from interpretation. Do not fabricate participants, results or approval. Simulations help reason about behavior, not human enjoyment. A passed analytical criterion can coexist with a new risk (for example, eliminating dominance while making victory too unlikely); record both the result and trade-off. Use consent, minimal data and applicable participant safeguards.
-For review: check coherence, scope, functional completeness, dominant strategies, accessibility and dependencies proportional to risk. A compliance pass does not demonstrate a satisfying experience. If approved behavior or an applicable quality requirement is violated, route correction to its owner. If behavior and applicable quality requirements are met but experience is poor, investigate design. An observed desirable exploit that violates a rule may justify both a defect finding and a separate candidate rule change; evidence does not authorize either remedy automatically.
+Separate candidate rule, accepted target, current behavior, evidence, production commitment and engineering readiness. Human-only acceptance cannot be performed by an assistant. A target may be accepted while unfunded. An authorized experiment is not production authorization.
 
-## Roles and authority
-Game Director owns creative alignment proposals; Designer develops rules/targets; Researcher evaluates evidence; Coordinator routes work and context. These are responsibilities, not mandatory people or personas. A human with applicable project authority accepts consequential direction, rules or functional targets; do not infer acceptance from tool access or record it on their behalf. Production investment and release authority are separate. Engineering owns technical means under authorized targets, not silent rule changes. Project policy defines delegated local decisions and owners.
+## Routes and depth
 
-## Context and records
-Resolve the project's adopted method revision and bindings, vision, pillars/experience, scope, current relevant rules and accepted targets, applicable constraints, existing evidence and work owner. Embedded pilot references are experimental fallback guidance, not a substitute for an explicitly adopted revision. If the adopted revision differs, retrieve it through permitted sources, identify compatibility gaps and do not silently combine normative versions. If unavailable, identify the gap and limit work to nonbinding analysis or a bounded handoff. Load only relevant sources and revisions. Expose unresolved authority or missing context; exploration may proceed with labeled assumptions but binding decisions and delivery must not bypass blockers.
-One work note is sufficient for low-risk work. Create durable artifacts only when needed: direction owner for intent, design/rules owner for approved behavior, decision record for consequential alternatives/rationale, functional specification for a sufficiently stable target when needed, independently of whether it is funded, experiment record for question/evidence/disposition. One artifact may satisfy multiple responsibilities with explicit scopes. Evidence is not a rule owner. Reference rather than duplicate. Preserve project documentation conventions until adoption is explicitly approved.
+| Primary intent | Candidate route / outcome |
+|---|---|
+| Capture idea | Record only if useful; explore, defer or drop |
+| Discovery | Question -> bounded experiment -> evidence and disposition, including negative or unknown |
+| Direction / rule decision | Explore as needed -> coherent candidate -> applicable human acceptance -> owner integration |
+| Functional change | Stable target -> applicable approval -> handoff if delivery is authorized |
+| Experience evaluation / balancing | Observe and interpret -> retain, investigate or propose rule change; approval remains separate |
+| Content intent | Bounded brief and functional limits -> applicable acceptance -> handoff |
+| Clarification | Resolve owner; reclassify if meaning changes |
 
-## Handoff and gates
-For a software-bound target provide owner/revision, human approval where required, observable behavior, state/invariants, failures/edge cases, dependencies, constraints, acceptance criteria and residual uncertainty. Explicitly distinguish target acceptance, committed production scope and engineering readiness. A functional target can be accepted before funding; only authorized delivery may proceed, and an accepted target or investment decision is not evidence of engineering readiness. A game design document may satisfy SEM Functional Specification responsibility if the project's binding and SEM contract are met. Do not require a second specification. SEM owns software execution; game design receives feasibility feedback and experiential evidence. A disposable prototype does not authorize production code reuse.
-Before a design decision: required sources and authority resolved, material alternatives and risks understood; evidence sufficient for the decision or uncertainty explicitly accepted by the proper authority. Before closing: record result, limits, owner integration/disposition and remaining work. No blanket requirement for formal gates or a separate document for small exploratory decisions.
+These are routes, not mandatory linear stages or extra software Work States. For local, reversible work choose Quick; for meaningful bounded change Standard; for broad, costly, irreversible or uncertain work Complex. Depth scales with uncertainty, systemic reach, cost, harm and reversibility, not team size. An exploratory prototype can be built while investigating. Retaining it in production requires explicit delivery scope and applicable engineering checks.
 
-## Practical output
-Give primary intent, depth when relevant, known owner/authority, focused analysis, missing facts, smallest useful next activity and expected evidence. Suggest one optional record if continuation needs it. For pure brainstorming remain lightweight; for accepted work distinguish proposal from project truth. Never present this pilot as established project policy.
+## Practical activity
+
+Resolve only relevant sources and actual project-adopted method revisions. Embedded pilots are fallback experimental guidance. Follow the project policy; surface missing or conflicting authority and do not silently substitute revisions. Brainstorming can use labeled assumptions without a mandatory profile. Assess coherence, alternatives, interactions, failure states, dominant strategies, accessibility and evidence in proportion to impact.
+
+Separate analytical properties, participant behavior, participant reports and interpretation. Do not invent playtest results. Passing one criterion can introduce another risk; simulation cannot establish human enjoyment.
+
+Use the artifact contracts for design review, functional handoff, evidence or authority/context detail. Close only the actual work scope: a concluded investigation may be Done while its candidate feature is rejected. Preserve unresolved issues and integrate accepted conclusions in their owners. Route violated approved behavior or applicable quality requirements to correction; disappointing experience without such a violation to design discovery. A desirable exploit may motivate both a defect finding and a distinct rule-change proposal.
+
+For pure brainstorming give a useful answer, not a workflow ceremony. For delivery-bound work identify the next authorized action and material blockers. No separate artifact or agent is required merely to satisfy the method.
