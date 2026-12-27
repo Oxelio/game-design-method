@@ -1,0 +1,19 @@
+# Game Design Method
+
+**Status: Research / Exploration — proposed, not normative.**
+
+A general method for designing games and validating intended player experiences through proportional analysis, experimentation, prototyping and playtesting. It should work for digital and tabletop games without requiring a particular engine, programming language, team size or AI tool.
+
+This project is coordinated with [Game Development Method](https://github.com/Oxelio/game-development-method) and must interoperate with [Software Engineering Method](https://github.com/Oxelio/software-engineering-method) for software delivery. Neither is required for a paper prototype.
+
+## Proposed responsibilities
+
+Game direction and experiential intent; game rules and systems; world, narrative and level design as relevant; functional specifications; discovery and playtest evidence; functional authority and changes. The distinction between design direction and product investment authority remains open.
+
+## Research and design
+
+- [Initial design hypotheses](design/foundations.md)
+- [Shared research register](https://github.com/Oxelio/game-development-method/blob/main/research/source-register.md)
+- [Shared evaluation plan](https://github.com/Oxelio/game-development-method/blob/main/research/evaluation-plan.md)
+
+Do not treat proposals as established rules. Prefer direct evidence from playable experiments to document volume. Human acceptance is required for normative changes. No license has been selected yet.
