@@ -14,6 +14,8 @@ Game direction and experiential intent; game rules and systems; world, narrative
 
 - [Initial design hypotheses](design/foundations.md)
 - [Discovery and player-experience evidence](design/discovery-and-playtesting.md) — experimental workflow and optional experiment record.
+- [Candidate artifact contracts](design/artifact-contracts.md) — ownership, functional acceptance and proportional review; proposed extension after 0.1.1.
+- [Functional target example](examples/functional-target.md) — one owner shared with delivery, no duplicate specification.
 - [Pilot operating model](design/pilot-method.md) — candidate work types, routes, roles and handoffs for the 0.1.1 pilot.
 - [Private pilot plugin source](plugin/) — versioned runtime adapter; [0.1.1 build and verification record](https://github.com/Oxelio/game-development-method/blob/main/docs/pilot-plugin-release-0.1.1.md), [pinned source lock](plugin/locks/0.1.1.json), and [0.1.0 historical receipt](https://github.com/Oxelio/game-development-method/blob/main/docs/pilot-plugin-release.md).
 - [Executed analytical route-choice experiment](experiments/route-choice/report.md) — reproducible model, sensitivity and limits; [formative playtest kit](experiments/route-choice/playtest-kit.md).
