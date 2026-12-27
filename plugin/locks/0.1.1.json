@@ -1,0 +1,32 @@
+{
+  "method_sources": {
+    "plugin.json": {
+      "commit": "e1a0f873250d2b2946ea99cc2325bf25668adc6b",
+      "git_blob": "ad6a4a93f57c2c6ae81a3e9840d345487f4271a3",
+      "path": "plugin/plugin.json",
+      "repository": "https://github.com/Oxelio/game-design-method"
+    },
+    "skills/game-design/SKILL.md": {
+      "commit": "e1a0f873250d2b2946ea99cc2325bf25668adc6b",
+      "git_blob": "8654604a5a351952967bc4149125dd233e0441b7",
+      "path": "plugin/skills/game-design/SKILL.md",
+      "repository": "https://github.com/Oxelio/game-design-method"
+    },
+    "skills/game-design/references/pilot-method.md": {
+      "commit": "e1a0f873250d2b2946ea99cc2325bf25668adc6b",
+      "git_blob": "3ecb50eec1486c54efe5d05a5a556bec9a09a0e0",
+      "path": "design/pilot-method.md",
+      "repository": "https://github.com/Oxelio/game-design-method"
+    }
+  },
+  "name": "game-design-method",
+  "schema_version": 1,
+  "sem_baseline": {
+    "bundled": false,
+    "commit": "a8f7b6d36f9907fc5f0c125ae62c0b223da7d79e",
+    "note": "Resolve adopted SEM sources through authorized context; no inter-plugin call is assumed.",
+    "repository": "https://github.com/Oxelio/software-engineering-method"
+  },
+  "skill": "game-design",
+  "version": "0.1.1"
+}
