@@ -16,6 +16,7 @@ Game direction and experiential intent; game rules and systems; world, narrative
 - [Discovery and player-experience evidence](design/discovery-and-playtesting.md) — experimental workflow and optional experiment record.
 - [Pilot operating model](design/pilot-method.md) — candidate work types, routes, roles and handoffs for the 0.1.0 pilot.
 - [Private pilot plugin source](plugin/) — versioned runtime adapter; [build and verification record](https://github.com/Oxelio/game-development-method/blob/main/docs/pilot-plugin-release.md).
+- [Executed analytical route-choice experiment](experiments/route-choice/report.md) — reproducible model, sensitivity and limits.
 - [Plugin evaluation protocol](https://github.com/Oxelio/game-development-method/blob/main/experiments/plugin-evaluation-protocol.md) — behavior tests and field pilot plan.
 - [Shared research register](https://github.com/Oxelio/game-development-method/blob/main/research/source-register.md)
 - [Shared evaluation plan](https://github.com/Oxelio/game-development-method/blob/main/research/evaluation-plan.md)
