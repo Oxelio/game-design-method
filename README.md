@@ -13,6 +13,7 @@ Game direction and experiential intent; game rules and systems; world, narrative
 ## Research and design
 
 - [Initial design hypotheses](design/foundations.md)
+- [Discovery and player-experience evidence](design/discovery-and-playtesting.md) — experimental workflow and optional experiment record.
 - [Shared research register](https://github.com/Oxelio/game-development-method/blob/main/research/source-register.md)
 - [Shared evaluation plan](https://github.com/Oxelio/game-development-method/blob/main/research/evaluation-plan.md)
 
